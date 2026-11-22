@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "vortylib",
+  "version": "${version}",
+  "name": "VortyLib",
+  "description": "Simple library mod used for features in mods developed by Vortianski",
+  "authors": [
+    "Vortianski"
+  ],
+  "contact": {
+    "homepage": "https://fabricmc.net/",
+    "sources": "https://github.com/FabricMC/fabric-example-mod"
+  },
+  "license": "CC0-1.0",
+  "icon": "logo.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "xox.labvorty.vortylib.fabric.VortyLibModFabric"
+    ],
+    "client": [
+      "xox.labvorty.vortylib.fabric.client.VortyLibModFabricClient"
+    ],
+    "emi": [
+      "xox.labvorty.vortylib.fabric_compat.emi.EmiCompat"
+    ]
+  },
+  "mixins": [
+    "vortylib.mixins.json",
+    "vortylib-fabric.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "another-mod": "*"
+  }
+}

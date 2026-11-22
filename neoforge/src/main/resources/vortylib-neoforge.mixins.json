@@ -1,0 +1,18 @@
+{
+  "required": true,
+  "package": "xox.labvorty.vortylib.neo_mixin",
+  "compatibilityLevel": "JAVA_21",
+  "minVersion": "0.8",
+  "client": [
+    "client.AbstractContainerScreenMixin",
+    "client.CreativeModeInventoryScreenAccessor",
+    "client.CreativeModeInventoryScreenMixin",
+    "client.PlayerRendererMixin",
+    "client.BlockModelDefinitionDeserializerMixin"
+  ],
+  "mixins": [
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

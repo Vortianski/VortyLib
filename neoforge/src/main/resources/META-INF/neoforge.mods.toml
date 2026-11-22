@@ -1,0 +1,34 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+#issueTrackerURL = ""
+license = "Insert License Here"
+
+[[mods]]
+modId = "vortylib"
+version = "${version}"
+displayName = "VortyLib"
+authors = "Vortianski"
+description = '''
+Simple library mod used for features in mods developed by Vortianski
+'''
+logoFile = "logo.png"
+
+[[dependencies.vortylib]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.vortylib]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[mixins]]
+config = "vortylib.mixins.json"
+
+[[mixins]]
+config = "vortylib-neoforge.mixins.json"

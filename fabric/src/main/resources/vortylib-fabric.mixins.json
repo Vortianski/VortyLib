@@ -1,0 +1,21 @@
+{
+  "required": true,
+  "package": "xox.labvorty.vortylib.fabric_mixin",
+  "compatibilityLevel": "JAVA_21",
+  "minVersion": "0.8",
+  "client": [
+    "client.PlayerRendererMixin",
+    "client.AbstractContainerScreenMixin",
+    "client.CreativeModeInventoryScreenAccessor",
+    "client.CreativeModeTabMixin",
+    "client.CreativeModeInventoryScreenMixin",
+    "client.ShaderInstanceMixin",
+    "client.GameRendererMixin",
+    "client.BlockModelDefinitionDeserializerMixin"
+  ],
+  "mixins": [
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
