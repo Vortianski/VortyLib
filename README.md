@@ -38,7 +38,7 @@ VortyLib bundles common rendering, block, item, GUI, and text utilities so downs
 
 ## Planned Features
 
-No additional features are currently planned.
+- Improve compatibility with Iris Shaders (Type: LONG-TERM)
 
 ---
 
