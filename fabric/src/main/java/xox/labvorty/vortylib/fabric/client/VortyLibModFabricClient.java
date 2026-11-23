@@ -11,6 +11,7 @@ import xox.labvorty.vortylib.data.config.*;
 import xox.labvorty.vortylib.data.network.FloatingTextPacket;
 import xox.labvorty.vortylib.data.network.FloatingTextPacketHandler;
 import xox.labvorty.vortylib.entity.renderer.SeatEntityRenderer;
+import xox.labvorty.vortylib.fabric.RenderTypes;
 import xox.labvorty.vortylib.fabric.subscribed.ShaderEvents;
 import xox.labvorty.vortylib.gui.theme.PanoramaTheme;
 import xox.labvorty.vortylib.gui.theme.ThemeSpriteSet;
@@ -22,6 +23,7 @@ public final class VortyLibModFabricClient implements ClientModInitializer {
     public void onInitializeClient() {
         ShaderEvents.register();
         EntityRendererRegistry.register(VortyLibEntities.SEAT_ENTITY, SeatEntityRenderer::new);
+        RenderTypes.register();
         VortyLibClientNetworking.addNetworkMessage(
                 FloatingTextPacket.TYPE,
                 FloatingTextPacketHandler::handleClient

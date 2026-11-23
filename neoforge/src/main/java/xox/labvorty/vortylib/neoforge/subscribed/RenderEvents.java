@@ -2,6 +2,7 @@ package xox.labvorty.vortylib.neoforge.subscribed;
 
 import net.minecraft.Util;
 import net.minecraft.resources.ResourceLocation;
+import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.client.event.RegisterRenderBuffersEvent;
@@ -10,9 +11,9 @@ import oshi.util.tuples.Pair;
 import xox.labvorty.vortylib.init.VortyLibRenderTypes;
 import xox.labvorty.vortylib.neoforge.init.RenderTypes;
 
-@EventBusSubscriber
+@EventBusSubscriber(value = Dist.CLIENT)
 public class RenderEvents {
-    private static ResourceLocation DEBUG_TEXTURE = ResourceLocation.fromNamespaceAndPath("minecraft", "textures/block/debug.png");
+    private static final ResourceLocation DEBUG_TEXTURE = ResourceLocation.fromNamespaceAndPath("minecraft", "textures/block/debug.png");
 
     @SubscribeEvent
     public static void register(RegisterRenderBuffersEvent event) {

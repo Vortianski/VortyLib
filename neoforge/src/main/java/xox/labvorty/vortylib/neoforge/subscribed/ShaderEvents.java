@@ -5,6 +5,7 @@ import com.mojang.blaze3d.systems.RenderSystem;
 import com.mojang.blaze3d.vertex.DefaultVertexFormat;
 import net.minecraft.client.Minecraft;
 import net.minecraft.resources.ResourceLocation;
+import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.EventPriority;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
@@ -16,7 +17,7 @@ import xox.labvorty.vortylib.neoforge.compat.iris.CompatibleShaderInstance;
 
 import java.io.IOException;
 
-@EventBusSubscriber
+@EventBusSubscriber(value = Dist.CLIENT)
 public class ShaderEvents {
     @SubscribeEvent(priority = EventPriority.HIGHEST)
     public static void register(RegisterShadersEvent event) {
@@ -46,27 +47,21 @@ public class ShaderEvents {
                     ResourceLocation.fromNamespaceAndPath("vortylib", "entity_translucent_mask"),
                     DefaultVertexFormat.NEW_ENTITY
             );
-            event.registerShader(VortyLibShaders.ENTITY_TRANSLUCENT_MASK, shaderInstance -> {
-                VortyLibShaders.ENTITY_TRANSLUCENT_MASK.apply();
-            });
+            event.registerShader(VortyLibShaders.ENTITY_TRANSLUCENT_MASK, shaderInstance -> VortyLibShaders.ENTITY_TRANSLUCENT_MASK.apply());
 
             VortyLibShaders.ENTITY_NEGATIVE = new CompatibleShaderInstance(
                     event.getResourceProvider(),
                     ResourceLocation.fromNamespaceAndPath("vortylib", "entity_negative"),
                     DefaultVertexFormat.NEW_ENTITY
             );
-            event.registerShader(VortyLibShaders.ENTITY_NEGATIVE, shaderInstance -> {
-                VortyLibShaders.ENTITY_NEGATIVE.apply();
-            });
+            event.registerShader(VortyLibShaders.ENTITY_NEGATIVE, shaderInstance -> VortyLibShaders.ENTITY_NEGATIVE.apply());
 
             VortyLibShaders.ENTITY_TRUE_NEGATIVE = new CompatibleShaderInstance(
                     event.getResourceProvider(),
                     ResourceLocation.fromNamespaceAndPath("vortylib", "entity_true_negative"),
                     DefaultVertexFormat.NEW_ENTITY
             );
-            event.registerShader(VortyLibShaders.ENTITY_TRUE_NEGATIVE, shaderInstance -> {
-                VortyLibShaders.ENTITY_TRUE_NEGATIVE.apply();
-            });
+            event.registerShader(VortyLibShaders.ENTITY_TRUE_NEGATIVE, shaderInstance -> VortyLibShaders.ENTITY_TRUE_NEGATIVE.apply());
 
             VortyLibShaders.ENTITY_CRYSTAL = new CompatibleShaderInstance(
                     event.getResourceProvider(),
@@ -108,9 +103,7 @@ public class ShaderEvents {
                     ResourceLocation.fromNamespaceAndPath("vortylib", "entity_polychromatic"),
                     DefaultVertexFormat.NEW_ENTITY
             );
-            event.registerShader(VortyLibShaders.ENTITY_POLYCHROMATIC, shaderInstance -> {
-                VortyLibShaders.ENTITY_POLYCHROMATIC.apply();
-            });
+            event.registerShader(VortyLibShaders.ENTITY_POLYCHROMATIC, shaderInstance -> VortyLibShaders.ENTITY_POLYCHROMATIC.apply());
 
             VortyLibShaders.ENTITY_NEBULA = new CompatibleShaderInstance(
                     event.getResourceProvider(),

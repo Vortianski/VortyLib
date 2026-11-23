@@ -20,6 +20,5 @@ public final class VortyLibModFabric implements ModInitializer {
                 FloatingTextPacket.CODEC,
                 FloatingTextPacketHandler::handleServer
         );
-        RenderTypes.register();
     }
 }
