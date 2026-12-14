@@ -6,8 +6,8 @@ import xox.labvorty.vortylib.VortyLibNetworking;
 import xox.labvorty.vortylib.VortyLibMod;
 import xox.labvorty.vortylib.data.network.FloatingTextPacket;
 import xox.labvorty.vortylib.data.network.FloatingTextPacketHandler;
-import xox.labvorty.vortylib.init.VortyLibDataComponents;
-import xox.labvorty.vortylib.init.VortyLibEntities;
+import xox.labvorty.vortylib.fabric.init.VortyLibDataComponents;
+import xox.labvorty.vortylib.fabric.init.VortyLibEntities;
 
 public final class VortyLibModFabric implements ModInitializer {
     @Override

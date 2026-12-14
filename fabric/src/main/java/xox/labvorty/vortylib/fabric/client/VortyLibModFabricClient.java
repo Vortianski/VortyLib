@@ -22,7 +22,7 @@ public final class VortyLibModFabricClient implements ClientModInitializer {
     @Override
     public void onInitializeClient() {
         ShaderEvents.register();
-        EntityRendererRegistry.register(VortyLibEntities.SEAT_ENTITY, SeatEntityRenderer::new);
+        EntityRendererRegistry.register(VortyLibEntities.SEAT_ENTITY.get(), SeatEntityRenderer::new);
         RenderTypes.register();
         VortyLibClientNetworking.addNetworkMessage(
                 FloatingTextPacket.TYPE,

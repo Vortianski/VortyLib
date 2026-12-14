@@ -5,7 +5,7 @@ import net.minecraft.network.chat.Component;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.ItemStack;
 import xox.labvorty.vortylib.compat.emi.EmiHelper;
-import xox.labvorty.vortylib.init.VortyLibDataComponents;
+import xox.labvorty.vortylib.fabric.init.VortyLibDataComponents;
 
 import java.util.ArrayList;
 import java.util.LinkedHashMap;

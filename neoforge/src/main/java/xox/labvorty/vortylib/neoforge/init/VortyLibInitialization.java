@@ -1,4 +1,4 @@
-package xox.labvorty.vortylib.init;
+package xox.labvorty.vortylib.neoforge.init;
 
 import net.minecraft.client.gui.components.WidgetSprites;
 import net.minecraft.network.chat.Component;

@@ -4,7 +4,7 @@ import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.ItemStack;
 import org.jetbrains.annotations.NotNull;
 import xox.labvorty.vortylib.compat.emi.EmiHelper;
-import xox.labvorty.vortylib.init.VortyLibDataComponents;
+import xox.labvorty.vortylib.neoforge.init.VortyLibDataComponents;
 
 import java.util.*;
 

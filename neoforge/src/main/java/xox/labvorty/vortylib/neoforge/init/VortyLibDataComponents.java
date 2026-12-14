@@ -1,4 +1,4 @@
-package xox.labvorty.vortylib.init;
+package xox.labvorty.vortylib.neoforge.init;
 
 import com.mojang.serialization.Codec;
 import net.minecraft.core.component.DataComponentType;

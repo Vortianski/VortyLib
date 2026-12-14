@@ -1,4 +1,4 @@
-package xox.labvorty.vortylib.init;
+package xox.labvorty.vortylib.fabric.init;
 
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -10,7 +10,7 @@ import xox.labvorty.vortylib.VortyLibMod;
 import xox.labvorty.vortylib.entity.SeatEntity;
 
 public class VortyLibEntities {
-    public static final EntityType<SeatEntity> SEAT_ENTITY = register(
+    private static final EntityType<SeatEntity> SEAT_ENTITY = register(
             "seat_entity",
             EntityType.Builder.<SeatEntity>of(SeatEntity::new, MobCategory.MISC)
                     .noSummon()
@@ -29,5 +29,6 @@ public class VortyLibEntities {
     }
 
     public static void register() {
+        xox.labvorty.vortylib.init.VortyLibEntities.SEAT_ENTITY = () -> SEAT_ENTITY;
     }
 }

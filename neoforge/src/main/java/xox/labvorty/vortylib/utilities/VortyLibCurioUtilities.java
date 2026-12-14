@@ -71,7 +71,11 @@ public class VortyLibCurioUtilities {
         });
     }
 
-    public record CurioMatch<T>(ItemStack stack, T value) {}
+    public record CurioMatch<T>(ItemStack stack, T value, boolean enabled) {
+        public CurioMatch(ItemStack itemStack, T parameter) {
+            this(itemStack, parameter, true);
+        }
+    }
 
     @Nullable
     public static <T> CurioMatch<T> findFirstCurioOfType(LivingEntity livingEntity, Class<T> type) {
@@ -82,12 +86,14 @@ public class VortyLibCurioUtilities {
 
         for (ICurioStacksHandler stacksHandler : optionalHandler.get().getCurios().values()) {
             IDynamicStackHandler stacks = stacksHandler.getStacks();
+            List<Boolean> renders = stacksHandler.getRenders();
 
             for (int i = 0; i < stacks.getSlots(); i++) {
                 ItemStack stack = stacks.getStackInSlot(i);
 
                 if (!stack.isEmpty() && type.isInstance(stack.getItem())) {
-                    return new CurioMatch<>(stack, type.cast(stack.getItem()));
+                    boolean isVisible = renders.size() > i && renders.get(i);
+                    return new CurioMatch<>(stack, type.cast(stack.getItem()), isVisible);
                 }
             }
         }

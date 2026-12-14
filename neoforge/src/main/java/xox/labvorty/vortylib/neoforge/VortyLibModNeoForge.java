@@ -8,14 +8,13 @@ import net.neoforged.fml.ModContainer;
 import net.neoforged.fml.common.Mod;
 
 import net.neoforged.fml.config.ModConfig;
-import net.neoforged.neoforge.common.NeoForge;
 import net.neoforged.neoforge.network.event.RegisterPayloadHandlersEvent;
 import net.neoforged.neoforge.network.handling.IPayloadHandler;
 import net.neoforged.neoforge.network.registration.PayloadRegistrar;
 import xox.labvorty.vortylib.VortyLibMod;
 import xox.labvorty.vortylib.configs.ClientConfig;
-import xox.labvorty.vortylib.init.VortyLibDataComponents;
-import xox.labvorty.vortylib.init.VortyLibEntities;
+import xox.labvorty.vortylib.neoforge.init.VortyLibDataComponents;
+import xox.labvorty.vortylib.neoforge.init.VortyLibEntities;
 
 import java.util.HashMap;
 import java.util.Map;
@@ -25,7 +24,7 @@ public final class VortyLibModNeoForge {
     public VortyLibModNeoForge(IEventBus modEventBus, ModContainer modContainer) {
         VortyLibMod.init();
         modEventBus.addListener(this::registerNetworking);
-        VortyLibEntities.ENTITIES.register(modEventBus);
+        VortyLibEntities.register(modEventBus);
         VortyLibDataComponents.DATA_COMPONENT_TYPES.register(modEventBus);
 
         modContainer.registerConfig(ModConfig.Type.CLIENT, ClientConfig.SPEC);

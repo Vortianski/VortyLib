@@ -1,4 +1,4 @@
-package xox.labvorty.vortylib.init;
+package xox.labvorty.vortylib.neoforge.init;
 
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;

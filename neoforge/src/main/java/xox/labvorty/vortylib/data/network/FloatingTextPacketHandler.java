@@ -4,6 +4,7 @@ import net.minecraft.network.protocol.PacketFlow;
 import net.minecraft.server.level.ServerPlayer;
 import net.neoforged.neoforge.network.PacketDistributor;
 import net.neoforged.neoforge.network.handling.IPayloadContext;
+import xox.labvorty.vortylib.data.network.FloatingTextPacket;
 import xox.labvorty.vortylib.data.text.ClientFloatingTexts;
 
 public class FloatingTextPacketHandler {

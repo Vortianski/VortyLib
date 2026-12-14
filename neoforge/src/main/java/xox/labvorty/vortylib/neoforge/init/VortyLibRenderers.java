@@ -1,9 +1,10 @@
-package xox.labvorty.vortylib.init;
+package xox.labvorty.vortylib.neoforge.init;
 
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.client.event.EntityRenderersEvent;
 import xox.labvorty.vortylib.entity.renderer.SeatEntityRenderer;
+import xox.labvorty.vortylib.init.VortyLibEntities;
 
 @EventBusSubscriber
 public class VortyLibRenderers {

@@ -4,7 +4,7 @@ import net.minecraft.core.component.DataComponents;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.component.CustomData;
-import xox.labvorty.vortylib.init.VortyLibDataComponents;
+import xox.labvorty.vortylib.neoforge.init.VortyLibDataComponents;
 
 public class ExpansionHelpers {
     public static boolean isExpanded(ItemStack itemStack) {
