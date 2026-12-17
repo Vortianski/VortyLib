@@ -15,6 +15,7 @@ import xox.labvorty.vortylib.VortyLibMod;
 import xox.labvorty.vortylib.configs.ClientConfig;
 import xox.labvorty.vortylib.neoforge.init.VortyLibDataComponents;
 import xox.labvorty.vortylib.neoforge.init.VortyLibEntities;
+import xox.labvorty.vortylib.platform.neoforge.AttachmentRegistrarImpl;
 
 import java.util.HashMap;
 import java.util.Map;
@@ -26,6 +27,7 @@ public final class VortyLibModNeoForge {
         modEventBus.addListener(this::registerNetworking);
         VortyLibEntities.register(modEventBus);
         VortyLibDataComponents.DATA_COMPONENT_TYPES.register(modEventBus);
+        AttachmentRegistrarImpl.register(modEventBus);
 
         modContainer.registerConfig(ModConfig.Type.CLIENT, ClientConfig.SPEC);
     }
@@ -37,8 +39,7 @@ public final class VortyLibModNeoForge {
     }
 
     public static <T extends CustomPacketPayload> void addNetworkMessage(CustomPacketPayload.Type<T> id, StreamCodec<? extends FriendlyByteBuf, T> reader, IPayloadHandler<T> handler) {
-        if (networkingRegistered)
-            throw new IllegalStateException("Cannot register new network messages after networking has been registered!");
+        if (networkingRegistered) throw new IllegalStateException("Cannot register new network messages after networking has been registered!");
         MESSAGES.put(id, new NetworkMessage<>(reader, handler));
     }
 

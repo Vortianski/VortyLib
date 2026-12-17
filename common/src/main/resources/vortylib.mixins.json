@@ -8,7 +8,9 @@
     "client.StyleMixin",
     "client.StyleSerializerMixin",
     "client.StringRenderOutputMixin",
-    "client.FontMixin"
+    "client.FontMixin",
+    "client.ItemRendererMixin",
+    "client.SpriteContentsAccessor"
   ],
   "mixins": [
     "TagLoaderMixin"
